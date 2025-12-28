@@ -1,0 +1,17 @@
+# Build artifacts
+.build/
+.swiftpm/
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+
+# macOS
+.DS_Store
+*.dSYM
+
+# App bundle (will be in releases)
+KeyFlow.app/
+
+# Temporary files
+*.log
+*.tmp
